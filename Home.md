@@ -1,3 +1,6 @@
 This a knowledge base for the application which comprise of the requirements, challenges faced, concepts learnt during the process.
 ## Description
 This is an web application allowing the user to test the typing speed. The application is developed as a web application which can be accessed via URL once hosted. The application should provide a launch page where the user can select the total time for the current attempt and select the text to be used for the test from a predefined list of text. The application should provide an interface displaying the current performance of the user and updating the value of the metrics every second, Once the test is over the user must be presented with the level and a certificate with the name entered by the user which comprises the metrics like WPM, CPM and accuracy in a PDF format.
+
+## Design pattern.
+This application will make use of the module design pattern. Each component of the application is treated as an module, handling respective functionality. At a high level the application can be divided into data module - handling all the calculations, UI module handling all the displays and update on the screen,events module defining the events for the application.
